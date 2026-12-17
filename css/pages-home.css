@@ -5,6 +5,11 @@
   top: -10px;
 }
 
+.question-card__icon--filled {
+  background-color: black;
+  border-color: white;
+}
+
 .question-card__title,
 .question-card__question {
   text-align: center;
@@ -24,7 +29,9 @@
   font-weight: 600;
   cursor: pointer;
   box-shadow: 0 4px 12px rgba(79, 70, 229, 0.25);
-  transition: background-color 0.2s ease, transform 0.2s ease;
+  transition:
+    background-color 0.2s ease,
+    transform 0.2s ease;
 }
 
 .question-card__button:hover {
