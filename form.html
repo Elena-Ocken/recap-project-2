@@ -7,16 +7,32 @@
     <title>Document</title>
     <link rel="stylesheet" href="./styles.css" />
     <script scr="./index.js" defer></script>
+    <script scr="./form.js" defer></script>
   </head>
   <body>
     <header>
       <h1>Quiz App</h1>
     </header>
     <main>
-      <form>
-        <textarea class="question-card__title">Your question:</textarea>
-        <textarea las="question-card__answer">Your answer:</textarea>
-        <input type="text" class="question-card__tags" />
+      <form name="questionTextForm" id="questionText" data-js="questionText">
+        <h2 class="question-card__title">Your Question:</h2>
+        <label for="questionTextQuestion"> add your question</label>
+        <textarea
+          data-js="questionText--question"
+          id="questionTextQuestion"
+        ></textarea>
+        <h2 class="question-card__title">Your answer:</h2>
+        <label for="questionTextAnswer"> add your answer</label
+        ><textarea
+          class="question-card__answer"
+          data-js="questionText--answer"
+          id="questionTextAnswer"
+        ></textarea>
+        <input
+          type="text"
+          class="question-card__tags"
+          data-js="questionText--tags"
+        />
         <button type="submit">Submit</button>
       </form>
     </main>
