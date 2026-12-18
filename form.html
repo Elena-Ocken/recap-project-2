@@ -12,14 +12,17 @@
     <header>
       <h1>Quiz App</h1>
     </header>
-    <main></main>
+    <main>
+      <form>
+        <textarea class="question-card__title">Your question:</textarea>
+        <textarea las="question-card__answer">Your answer:</textarea>
+        <input type="text" class="question-card__tags" />
+        <button type="submit">Submit</button>
+      </form>
+    </main>
     <footer class="footer">
-      <a href="index.html" class="footer__link footer__link--active">
-        <img
-          class="footer__icon footer__icon--filled"
-          src="./assets/home_filled.png"
-          alt="home filled"
-        />
+      <a href="index.html" class="footer__link">
+        <img class="footer__icon" src="./assets/home.png" alt="home filled" />
       </a>
       <a href="bookmark.html" class="footer__link">
         <img
@@ -28,8 +31,8 @@
           alt="bookmark"
         />
       </a>
-      <a href="form.html" class="form__link">
-        <img class="form__icon" src="./assets/circle-plus.png" alt="form" />
+      <a href="form.html" class="footer__link footer__link--active">
+        <img class="footer__icon" src="./assets/circle-plus.png" alt="form" />
       </a>
       <a href="profile.html" class="footer__link">
         <img class="footer__icon" src="./assets/profile.png" alt="profile" />
