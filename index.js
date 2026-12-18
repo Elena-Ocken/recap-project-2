@@ -10,3 +10,15 @@ bookmark.addEventListener("click", () => {
     bookmark.src = "./assets/bookmark.png";
   }
 });
+
+const clickShowAnswer = document.querySelector('[data-js="clickShowAnswer"]');
+const showAnswer = document.querySelector('[data-js="showAnswer"]');
+const hide = clickShowAnswer.addEventListener("click", () => {
+  showAnswer.classList.toggle("card__answer--active");
+  if (showAnswer.style.display === "none") {
+    showAnswer.style.display = "block";
+  } else {
+    showAnswer.style.display = "none";
+  }
+  console.log("showAnswer");
+});
