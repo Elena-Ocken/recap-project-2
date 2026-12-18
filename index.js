@@ -1,5 +1,5 @@
 // phew… not a lot going on here. Please add some code!
-console.clear();
+console.log("index.js");
 const bookmark = document.querySelector('[data-js="bookmark"]');
 
 bookmark.addEventListener("click", () => {
